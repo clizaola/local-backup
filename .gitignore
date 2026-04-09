@@ -1,0 +1,12 @@
+# Local configuration — contains real credentials, never commit
+.env
+
+# Backups live inside the repo by default (./backups/postgres, ./backups/mysql)
+# so they don't collide with any pre-existing ~/backups folder. Never commit them.
+backups/
+*.dump
+*.sql
+*.sql.gz
+
+# macOS
+.DS_Store
